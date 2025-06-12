@@ -18,8 +18,9 @@ int drawDigit(int offset,
 		int digit,
 		Color color)
 {
-	Color ledColors[] = {DARKGRAY, DARKGRAY, DARKGRAY, DARKGRAY, DARKGRAY,
-		DARKGRAY, DARKGRAY};
+	Color offColor = (Color) {30, 30, 30, 255};
+	Color ledColors[] = {offColor, offColor, offColor, offColor, offColor,
+		offColor, offColor};
 	/*  000                                 *
 	 * 3   5                                *
 	 * 3   5                                *
