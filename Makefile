@@ -2,7 +2,7 @@ LDFLAGS = '-Wl,-rpath,$$ORIGIN' -L./ -I./ -lraylib -lGL -lm -lpthread -ldl -lrt 
 CFLAGS =
 CXXFLAGS = 
 
-all: star-balls stars2d stars-cpp oldZunLogo raindrops current-time
+all: star-balls stars2d stars-cpp oldZunLogo raindrops current-time math-board
 
 star-balls: raylib.h libraylib.so star-balls.o
 	$(CXX) -o star-balls star-balls.o $(LDFLAGS)
@@ -31,5 +31,10 @@ raindrops.o: raylib.h libraylib.so raindrops.c
 
 current-time: raylib.h libraylib.so current-time.o
 	$(CC) -o current-time current-time.o $(LDFLAGS)
-current-time.o: raylib.h libraylib.so star-balls.cpp
+current-time.o: raylib.h libraylib.so current-time.c
 	$(CC) -c -o current-time.o $(CFLAGS) current-time.c
+
+math-board: raylib.h libraylib.so math-board.o
+	$(CC) -o math-board math-board.o $(LDFLAGS)
+math-board.o: raylib.h libraylib.so math-board.c
+	$(CC) -c -o math-board.o $(CFLAGS) math-board.c
