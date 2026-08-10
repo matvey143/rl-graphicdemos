@@ -95,6 +95,9 @@ int main(void)
 						(Color) {0xFF, 0xFF, 0xFF, drops[i].alpha});
 			}
 		}
+#ifdef DEBUG
+			DrawFPS(0,0);
+#endif
 		EndDrawing();
 
 		prevWidth = curWidth;

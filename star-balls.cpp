@@ -81,6 +81,9 @@ int main()
 			}
 		}
 		EndMode3D();
+#ifdef DEBUG
+		DrawFPS(0,0);
+#endif
 		EndDrawing();
 	}
 	return 0;

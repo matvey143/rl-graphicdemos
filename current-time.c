@@ -149,6 +149,9 @@ int main(void)
 					tmtime->tm_sec / 10, ledOptions[selectedColor]);
 			offset = drawDigit(offset, hLedLength, vLedLength, ledWidth,
 					tmtime->tm_sec % 10, ledOptions[selectedColor]);
+#ifdef DEBUG
+			DrawFPS(0,0);
+#endif
 		}
 		EndDrawing();
 	}

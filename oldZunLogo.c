@@ -184,6 +184,9 @@ int main(void)
 				(Vector2) {(curWidth - textSize.x) / 2,
 				(curHeight - textSize.y) / 2},
 				32.0, 0.0, WHITE);
+#ifdef DEBUG
+			DrawFPS(0,0);
+#endif
 		}
 		EndDrawing();
 		prevWidth = curWidth;
